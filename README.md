@@ -22,6 +22,7 @@ my-useful-prompts/
 │   ├── blog-seo-articles.md
 │   ├── article-generation-prompts.md
 │   ├── freelance-prompts.md
+│   ├── viral-post.md
 │   └── academic-prompts.md
 ├── analysis/             # 分析関連のプロンプト
 │   └── data-analysis.md
